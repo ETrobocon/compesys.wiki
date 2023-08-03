@@ -1,20 +1,20 @@
-# ETロボコン2023競技システムとは・・・
+# ETロボコン2023競技システム
 
-以下のサービスを提供するサーバです。
+以下のサービスを提供するサーバです。競技については[規約｜ETロボコン](https://www.etrobo.jp/rules/)をご確認ください。
 
 * IoT列車から送出されるIMU情報の提供
 * IoT列車の速度設定
 * 撮影したミニフィグ画像のアップロード
 
-## 実行環境構築
+## 実行環境
 
 ### 必要機材
 
-* Raspberry Pi  
-	Model 3 以上のモデル  
+* Raspberry Pi 3 Model b以上  
 	動作確認済みモデル  
 	*	Raspberry Pi 4 Model B / 8GB
 	*	Raspberry Pi 400 USキーボード / 4GB
+	*	Raspberry Pi 3 Model B / 1GB (2018-19カメラシステム同等品)
 
 * microSDカード	1枚  
 	容量は16GB以上（32GB以上推奨）  
@@ -31,7 +31,7 @@
 	競技システムと開発用PCを接続するために使用します。  
 
 
-### 使用するツール
+### PC側で使用するツール
 
 * Raspberry Pi Imager  Version 1.7.5  
 	https://www.raspberrypi.com/software/  
@@ -41,4 +41,9 @@
 	https://ttssh2.osdn.jp/  
 	競技システムのサーバと通信するためのターミナル エミュレータ  
 
+## 環境構築：全体の流れ
+1. PC側に必要なソフトウェアをインストールします。
+1. Raspberry Pi側の環境を構築します。
+1. Raspberry Piと、PCを接続します。
+1. 動作確認します。※システム全ての動作を確認するには、ETロボコン2023難所組立図に記載の「IoT列車」の材料が別途必要です。
 

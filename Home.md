@@ -47,3 +47,27 @@
 1. Raspberry Piと、PCを接続します。
 1. 動作確認します。※システム全ての動作を確認するには、ETロボコン2023難所組立図に記載の「IoT列車」の材料が別途必要です。
 
+
+## 開発・実行環境
+### Raspberry Pi OS
+* Raspberry Pi OSのバージョンは、Debian version: 11 (bullseye) 32bit版を使います。  
+
+### 注意事項
+	環境構築にあたり、注意が必要な事柄を記載しておきます。  
+
+#### Node.js （LTS:18.17.0）
+* 2023年7月時点における最新LTSで開発しています。[Node.js公式](https://nodejs.org/ja/download)  
+* Raspberry Pi OSに同梱されているNode.jsのバージョンがv18ではない場合、一旦アンインストールして  
+  次のように、指定バージョンをインストールし直してください。  
+	`curl -fsSL https://deb.nodesource.com/setup_18.x | sudo -E bash -`  
+	`sudo apt-get install -y nodejs`  
+参考：[【2022年】Raspberry Piに最新版の Node.jsを超簡単にインストールする方法](http://www.neko.ne.jp/~freewing/raspberry_pi/raspberry_pi_install_newest_node_js/)  
+
+#### BLE(noble)
+* 競技システムとIoT列車の接続は、[noble](https://github.com/noble/noble)で実装しています。  
+* 実際にはabandonware版nobleを使用します。
+* 公式のREADME.mdに記載のライブラリはnpm install実行前に導入しておきます。  
+**Ubuntu/Debian/Raspbian**
+	```sh
+	sudo apt-get install bluetooth bluez libbluetooth-dev libudev-dev
+	```
